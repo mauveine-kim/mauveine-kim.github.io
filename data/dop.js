@@ -44,7 +44,7 @@ var defined_dop_projects = [
 
   {
     unreleased:true,
-    status:    "In Colour-Grading",
+    link:      "https://youtu.be/zGjrfp63utY?si=QPR4pZcAy2gi3DvT",
     thumbnail: "sts.jpg",
     category:  "Short Film",
     title:     "Still, The Stars",
