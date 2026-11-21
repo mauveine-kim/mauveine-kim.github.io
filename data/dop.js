@@ -43,7 +43,6 @@
 var defined_dop_projects = [
 
   {
-    unreleased:true,
     link:      "https://youtu.be/zGjrfp63utY?si=QPR4pZcAy2gi3DvT",
     thumbnail: "sts.jpg",
     category:  "Short Film",
