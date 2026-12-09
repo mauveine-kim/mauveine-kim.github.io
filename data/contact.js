@@ -23,6 +23,11 @@ var contact_phones = [
   {
     country: "DE",
     number:  "+49 173 3653282"
+  },
+  
+  {
+    country: "KR",
+    number:  "+82 10-4916-3282"
   }
 
 ];
