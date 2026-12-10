@@ -114,7 +114,7 @@ var defined_dop_projects = [
     title:     "Elephant Remembers",
     position:  "Camera, Social Media, & Editor",
     credits:   "Produced by Fotis Begklis",
-    award:     "2025 Arts Awards Student and Staff Collaboration of the Year"
+    award:     "2025 Arts Awards | Student and Staff Collaboration of the Year Winner"
   },
     
   {
@@ -123,7 +123,7 @@ var defined_dop_projects = [
     title:     "The London I Saw",
     position:  "Extra Footage Camera Operator",
     credits:   "Produced by Eliza Salnikova",
-    award:     "Royal Television Society Student TV Awards 2025 - Editing"
+    award:     "Royal Television Society | Student TV Awards 2025 - Editing Winner"
   },
   
   {
