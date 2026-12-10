@@ -26,7 +26,8 @@ var defined_editing_projects = [
     title:     "Dreams",
     position:  "Editor, VFX, & Sound Design",
     credits:   "Produced by Esther Levin, Directed by Eliza Salnikova",
-    award:     "February 2026 Absurd Film Festival Best Drama Winner"
+    award:     "Feb. 2026 Absurd Film Festival | Best Drama Winner",
+    award:     "Mar. 2026 Reale Film Festival | Honourable Mention - Best Female Drama"
   },
   
   {
