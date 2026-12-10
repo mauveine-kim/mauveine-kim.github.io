@@ -50,7 +50,7 @@ var defined_editing_projects = [
     thumbnail: "IC.jpg",
     category:  "Vertical Short-Form Series",
     title:     "I Cook",
-    position:  "Supervising Editor & Director of Photography",
+    position:  "Producer, Supervising Editor, & Director of Photography",
     credits:   "Produced by Sunyu Kim, Directed by Heather Jarek and Eliza Salnikova"
   },
 
@@ -58,7 +58,7 @@ var defined_editing_projects = [
     link:      "https://www.youtube.com/watch?v=XUmpkVZd1P8",
     category:  "Short Film",
     title:     "Filmmaking Intelligence",
-    position:  "Editor & Director of Photography",
+    position:  "Co-Producer, Editor, & Director of Photography",
     credits:   "Produced by Aashika Mamgain and Sunyu Kim, Directed by Heather Jarek"
   },
   
@@ -66,7 +66,7 @@ var defined_editing_projects = [
     link:      "https://youtu.be/19qQ3qHKrDU?si=0PH7bsf5kWeyUl-A",
     category:  "Review",
     title:     "영화같은 동영상을 위한 도구 - 모먼트(Moment) 애너모픽 렌즈 리뷰",
-    position:  "Editor & Director of Photography",
+    position:  "Writer, Editor, & Director of Photography",
     credits:   "Produced, Written, and Directed by Sunyu Kim",
   },
   
@@ -74,7 +74,7 @@ var defined_editing_projects = [
     link:      "https://youtu.be/q6qsEIt9rYg?si=OWqCJeLcy5PpmqkC&t=5",
     category:  "Advertisement",
     title:     "BICC Promotional Film",
-    position:  "Editor & Director of Photography",
+    position:  "Writer, Editor, & Director of Photography",
     credits:   "Produced by Chris Berwick, Written and Directed by Sunyu Kim"
   }
   
