@@ -48,7 +48,8 @@ var defined_dop_projects = [
     category:  "Short Film",
     title:     "Still, The Stars",
     position:  "Director of Photography",
-    credits:   "Produced by Esther Levin, Directed by Eliza Salnikova"
+    credits:   "Produced by Esther Levin, Directed by Eliza Salnikova",
+    award:     "2026 Anti-War International Independent Film Festival | Nominated",
   },
   
   {
@@ -58,7 +59,7 @@ var defined_dop_projects = [
     title:     "Echoes of Stones",
     position:  "Director of Photography",
     credits:   "Produced and Directed by Eliza Salnikova",
-    award:     "2026 Athens International Monthly Art Film Festival Honourable Mention - Best Documentary"
+    award:     "Nov. 2026 Athens International Monthly Art Film Festival | Honourable Mention - Best Documentary"
   },
 
   {
