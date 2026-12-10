@@ -75,7 +75,7 @@ var defined_dop_projects = [
     thumbnail: "IC.jpg",
     category:  "Vertical Short-Form Series",
     title:     "I Cook",
-    position:  "Director of Photography & Supervising Editor",
+    position:  "Producer, Director of Photography, & Supervising Editor",
     credits:   "Produced by Sunyu Kim, Directed by Heather Jarek and Eliza Salnikova"
   },
   
@@ -84,7 +84,7 @@ var defined_dop_projects = [
     thumbnail: "DIZ.jpg",
     category:  "Advertisement",
     title:     "Dizziak Advertisement",
-    position:  "Director of Photography",
+    position:  "Director of Photography & Co-Editor",
     credits:   "Produced by Marco Capelli, et al., Directed by Pratham Bhatia"
   },
 
@@ -92,7 +92,7 @@ var defined_dop_projects = [
     link:      "https://youtu.be/WddHcq3gxCM?si=jfFQOdGJZCSvwT4o",
     category:  "Live-Concert",
     title:     "Dog Saints at the George Tavern",
-    position:  "Roaming Camera",
+    position:  "Producer & Roaming Camera",
     credits:   "Produced by Sunyu Kim"
   },
   
@@ -155,7 +155,7 @@ var defined_dop_projects = [
     link:      "https://youtu.be/rRAVlv0GYyE?si=Eeo1_wyl2fuGtab2",
     category:  "Short Documentary",
     title:     "A Lens on London's Wildlife",
-    position:  "Director of Photography",
+    position:  "Producer & Director of Photography",
     credits:   "Produced by Sunyu Kim, Directed by Madeleine Lavers",
   },
 
@@ -163,7 +163,7 @@ var defined_dop_projects = [
     link:      "https://www.youtube.com/watch?v=XUmpkVZd1P8",
     category:  "Short Film",
     title:     "Filmmaking Intelligence",
-    position:  "Director of Photography & Editor",
+    position:  "Co-Producer, Director of Photography, & Editor",
     credits:   "Produced by Aashika Mamgain and Sunyu Kim, Directed by Heather Jarek"
   },
 
@@ -171,7 +171,7 @@ var defined_dop_projects = [
     link:      "https://youtu.be/19qQ3qHKrDU?si=0PH7bsf5kWeyUl-A",
     category:  "Review",
     title:     "영화같은 동영상을 위한 도구 - 모먼트(Moment) 애너모픽 렌즈 리뷰",
-    position:  "Director of Photography & Editor",
+    position:  "Producer, Director of Photography, & Editor",
     credits:   "Produced, Written, and Directed by Sunyu Kim",
   },
   
@@ -179,7 +179,7 @@ var defined_dop_projects = [
     link:      "https://youtu.be/q6qsEIt9rYg?si=OWqCJeLcy5PpmqkC&t=5",
     category:  "Advertisement",
     title:     "BICC Promotional Film",
-    position:  "Director of Photography & Editor",
+    position:  "Writer, Director of Photography, & Editor",
     credits:   "Produced by Chris Berwick, Written and Directed by Sunyu Kim"
   }
 
