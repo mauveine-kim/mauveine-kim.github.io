@@ -11,8 +11,6 @@
 var defined_editing_projects = [
 
   {
-    unreleased:true,
-    status:    "In Sound Design",
     thumbnail: "for.jpg",
     category:  "Short Film",
     title:     "Formality",
@@ -61,6 +59,14 @@ var defined_editing_projects = [
     title:     "Filmmaking Intelligence",
     position:  "Co-Producer, Editor, & Director of Photography",
     credits:   "Produced by Aashika Mamgain and Sunyu Kim, Directed by Heather Jarek"
+  },
+
+  {
+    link:      "https://youtu.be/504w9QYR11c?si=Kq4C6Bb4ZvmGZsZ3",
+    category:  "Short Live-TV",
+    title:     "Career Focus",
+    position:  "Director & Lighting Director",
+    credits:   "Produced by Sophia Labbett"
   },
   
   {
