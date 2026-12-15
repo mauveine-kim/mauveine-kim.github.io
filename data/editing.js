@@ -11,6 +11,7 @@
 var defined_editing_projects = [
 
   {
+    link:      "https://youtu.be/zH0jwchLiqE?si=iCE_6gIjE1QQXKTZ",
     thumbnail: "for.jpg",
     category:  "Short Film",
     title:     "Formality",
