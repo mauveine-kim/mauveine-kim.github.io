@@ -68,6 +68,14 @@ var defined_editing_projects = [
     position:  "Director & Lighting Director",
     credits:   "Produced by Sophia Labbett"
   },
+
+   {
+    link:      "https://www.youtube.com/watch?v=eUNb_UBhEAI",
+    category:  "Short Film",
+    title:     "Lights Camera Massacre",
+    position:  "1st Assistant Director",
+    credits:   "Produced by Karen Ng"
+  },
   
   {
     link:      "https://youtu.be/19qQ3qHKrDU?si=0PH7bsf5kWeyUl-A",
