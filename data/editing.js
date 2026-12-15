@@ -15,7 +15,7 @@ var defined_editing_projects = [
     thumbnail: "for.jpg",
     category:  "Short Film",
     title:     "Formality",
-    position:  "Editor, Colour Grade, & Assistant Camera",
+    position:  "Editor, Colourist, & Assistant Camera",
     credits:   "Directed by Eliza Salnikova and Esther Levin"
   },
 
@@ -41,7 +41,7 @@ var defined_editing_projects = [
     link:      "https://youtu.be/n0NIlDC9T4g?si=kqNgLOZKPMizpkHL",
     category:  "Short Documentary",
     title:     "Roots and Shoots",
-    position:  "Editor, Sound Mixer, & Colour Grader",
+    position:  "Editor, Sound Mixer, & Colourist",
     credits:   "Produced and Directed by Fotis Begklis"
   },
 
