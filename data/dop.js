@@ -132,7 +132,7 @@ var defined_dop_projects = [
     category:  "Short Documentary",
     title:     "For a Taste of Persia",
     position:  "Director of Photography",
-    credits:   "Produced by Yzael Sharif, Directed by Ela Gorkay"
+    credits:   "Directed by Ela Gorkay"
   },
 
   {
